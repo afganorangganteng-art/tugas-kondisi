@@ -1,0 +1,49 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "dgbTuo_VcYM3",
+        "outputId": "006bf9f6-79e3-4a8b-96b0-659d977fe115"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "diskon 10%\n",
+            "harga 100.000\n",
+            "total 6\n"
+          ]
+        }
+      ],
+      "source": [
+        "belanja = 500.000\n",
+        "if( belanja >= 250.000 ):\n",
+        " print(\"diskon 10%\")\n",
+        " print(\"harga 100.000\")\n",
+        " print(\"total 6\")\n",
+        "else:\n",
+        " print(\"diskon 5%\")"
+      ]
+    }
+  ]
+}
